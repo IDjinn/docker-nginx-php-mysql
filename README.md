@@ -34,7 +34,7 @@ This project provides a Dockerized setup for running a web application with Ngin
 Clone this repository to your local machine:
 
 ```bash
-git clone https://github.com/yourusername/docker-nginx-php-mysql.git
+git clone https://github.com/IDjinn/docker-nginx-php-mysql.git
 cd docker-nginx-php-mysql
 ```
 
